@@ -1,0 +1,288 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.app-subtitle {
+  margin-top: 8px;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-section {
+  position: relative;
+}
+
+.search-wrapper {
+  position: relative;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 1px rgba(79, 70, 229, 0.5);
+}
+
+.search-loader {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  color: white;
+}
+
+.search-dropdown {
+  position: absolute;
+  width: 100%;
+  margin-top: 4px;
+  background: #020617;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  list-style: none;
+  padding: 4px 0;
+  max-height: 260px;
+  overflow-y: auto;
+  z-index: 10;
+  color: white;
+}
+
+.search-item {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.search-item:hover {
+  background: #111827;
+}
+
+.search-item-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.controls-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.selected-chip-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: white;
+}
+
+.selected-chip {
+  background: #111827;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  border: 1px solid #1f2937;
+}
+
+.primary-btn,
+.secondary-btn {
+  border-radius: 999px;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary-btn {
+  background: #4f46e5;
+  color: #e5e7eb;
+}
+
+.primary-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.secondary-btn {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+/* Hero details */
+
+.content-section {
+  margin-top: 8px;
+}
+
+.hero-details {
+  background: #020617;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  padding: 16px;
+  color: white;
+}
+
+.placeholder-card {
+  background: #020617;
+  border-radius: 16px;
+  border: 1px dashed #1f2937;
+  padding: 24px;
+  text-align: center;
+  color: white;
+}
+
+.hero-header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.hero-header h2 {
+  margin: 0 0 8px;
+}
+
+.hero-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.hero-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.hero-section h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.hero-section ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+}
+
+.comparison-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.comparison-card {
+  background: #020617;
+  border-radius: 18px;
+  border: 1px solid #1f2937;
+  padding: 16px;
+  max-width: 1100px;
+  width: 100%;
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.comparison-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.comparison-grid {
+  display: grid;
+  gap: 4px;
+  font-size: 0.85rem;
+}
+
+.comparison-cell {
+  padding: 6px 8px;
+  border-bottom: 1px solid #111827;
+  border-right: 1px solid #111827;
+  text-align: center;
+}
+
+.comparison-label-cell {
+  text-align: left;
+  font-weight: 500;
+  background: #020617;
+  position: sticky;
+  left: 0;
+}
+
+.comparison-hero-header {
+  background: #020617;
+}
+
+.comparison-hero-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 999px;
+  object-fit: cover;
+  margin-bottom: 4px;
+}
+
+.comparison-hero-name {
+  font-weight: 500;
+    color: white;
+
+}
+
+.comparison-cell-highlight {
+  background: #1d283a;
+  box-shadow: 0 0 0 1px #4f46e5;
+}
